@@ -93,3 +93,6 @@ If you use this work, please cite it (see [`CITATION.cff`](CITATION.cff)).
 ## 📄 License & data
 
 Code: [MIT](LICENSE). Data: **© OpenStreetMap contributors**, available under the [ODbL](https://www.openstreetmap.org/copyright).
+
+## Acknowledgements
+Developed with assistance from Claude (Anthropic). Data © OpenStreetMap contributors.
