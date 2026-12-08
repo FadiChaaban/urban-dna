@@ -2,7 +2,7 @@
 
 **A morphological fingerprint of any neighbourhood, built from OpenStreetMap building footprints.**
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_USER/urban-dna/blob/main/urban_dna_colab.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/FadiChaaban/urban-dna/blob/main/urban_dna_colab.ipynb)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![Data: OSM](https://img.shields.io/badge/data-OpenStreetMap-7ebc6f)
@@ -32,7 +32,7 @@ Most building-footprint tutorials stop at *download → map → export*.
 **Local:**
 
 ```bash
-git clone https://github.com/YOUR_USER/urban-dna.git
+git clone https://github.com/FadiChaaban/urban-dna.git
 cd urban-dna
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt jupyter
