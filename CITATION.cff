@@ -3,9 +3,9 @@ message: "If you use this software, please cite it as below."
 title: "Urban DNA: a morphological fingerprint of any neighbourhood from OpenStreetMap"
 type: software
 authors:
-  - family-names: "YOUR_LASTNAME"
-    given-names: "YOUR_FIRSTNAME"
-repository-code: "https://github.com/YOUR_USER/urban-dna"
+  - family-names: "CHAABAN"
+    given-names: "Fadi"
+repository-code: "https://github.com/FadiChaaban/urban-dna"
 license: MIT
 date-released: "2026-12-08"
 keywords:
