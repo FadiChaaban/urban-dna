@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Urban DNA: a morphological fingerprint of any neighbourhood from OpenStreetMap"
+type: software
+authors:
+  - family-names: "YOUR_LASTNAME"
+    given-names: "YOUR_FIRSTNAME"
+repository-code: "https://github.com/YOUR_USER/urban-dna"
+license: MIT
+date-released: "2026-12-08"
+keywords:
+  - GIS
+  - spatial analysis
+  - urban morphology
+  - OpenStreetMap
+  - building footprints

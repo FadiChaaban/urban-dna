@@ -1,0 +1,9 @@
+geopandas
+shapely
+scikit-learn
+matplotlib
+folium
+osmnx
+libpysal
+esda
+mapclassify

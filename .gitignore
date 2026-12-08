@@ -1,0 +1,7 @@
+urban_dna_output/
+urban_dna_results.zip
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+*.pyc
+.venv/
